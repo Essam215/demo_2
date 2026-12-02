@@ -16,7 +16,6 @@ class ProductItem extends StatelessWidget {
       elevation: 2,
       color: Colors.white,
       shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
-      clipBehavior: Clip.antiAlias,
       child: Padding(
         padding: const EdgeInsets.all(12),
         child: Column(
@@ -27,18 +26,8 @@ class ProductItem extends StatelessWidget {
               child: Image.network(
                 product.image,
                 width: double.infinity,
-                height: 96,
+                height: 220,
                 fit: BoxFit.cover,
-                errorBuilder: (context, error, stackTrace) => Container(
-                  width: double.infinity,
-                  height: 96,
-                  color: Colors.grey.shade200,
-                  child: const Icon(
-                    Icons.image_outlined,
-                    size: 40,
-                    color: Colors.grey,
-                  ),
-                ),
               ),
             ),
 
